@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,097 · **Forks**: 292 · **Open issues**: 0 · **Contributors**: 90
+- **Stars**: 1,098 · **Forks**: 290 · **Open issues**: 0 · **Contributors**: 90
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 285 · **Open PRs**: 38 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9120
+- **Releases**: 70 · **Merged PRs**: 286 · **Open PRs**: 37 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9121
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 17 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 1 | 18 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 1 | 19 | 5 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 2 | 24 | 7 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 11 | 46 | 12 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 22 | 52 | 12 | 0 | 0 | 535 |
+| 30d | 2026-11-01 | 0 | 18 | 4 | 0 | 0 | 42 |
+| last60d | 2026-10-02 | 1 | 19 | 4 | 0 | 0 | 47 |
+| 90d | 2026-09-02 | 1 | 20 | 4 | 0 | 0 | 54 |
+| last180d | 2026-06-04 | 2 | 25 | 6 | 0 | 0 | 92 |
+| 360d | 2025-12-06 | 11 | 47 | 11 | 0 | 0 | 305 |
+| last720d | 2024-12-11 | 22 | 53 | 11 | 0 | 0 | 536 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for macports-base lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:22:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:17:44Z._
