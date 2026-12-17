@@ -14,14 +14,14 @@ x install macports-base
 
 ## Code insight
 
-Total: **1,189,096** lines of code across **2584** files in the top 5 languages.
+Total: **1,199,509** lines of code across **2584** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 498,711 | 215,789 | 66,442 | 605 |
+| C | 509,118 | 213,907 | 65,708 | 605 |
 | Tcl | 408,855 | 105,232 | 61,054 | 1201 |
 | Html | 150,485 | 2,822 | 1,503 | 530 |
-| CHeader | 56,544 | 34,708 | 6,448 | 228 |
+| CHeader | 56,549 | 34,783 | 6,448 | 228 |
 | M4 | 27,480 | 7,375 | 1,662 | 20 |
 
 ## OpenSSF Scorecard
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.13.0-beta1` (2026-10-13)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 43
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 291 · **Open PRs**: 35 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9148
+- **Releases**: 71 · **Merged PRs**: 291 · **Open PRs**: 36 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9149
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 23 | 2 | 0 | 0 | 63 |
-| last60d | 2026-10-16 | 1 | 24 | 2 | 0 | 0 | 71 |
-| 90d | 2026-09-16 | 2 | 25 | 2 | 0 | 0 | 79 |
-| last180d | 2026-06-18 | 3 | 28 | 4 | 0 | 0 | 112 |
-| 360d | 2025-12-20 | 12 | 51 | 9 | 0 | 0 | 317 |
-| last720d | 2024-12-25 | 23 | 58 | 9 | 0 | 0 | 563 |
+| 30d | 2026-11-17 | 1 | 23 | 3 | 0 | 0 | 64 |
+| last60d | 2026-10-18 | 1 | 24 | 3 | 0 | 0 | 72 |
+| 90d | 2026-09-18 | 2 | 25 | 3 | 0 | 0 | 80 |
+| last180d | 2026-06-20 | 3 | 28 | 5 | 0 | 0 | 113 |
+| 360d | 2025-12-22 | 12 | 51 | 10 | 0 | 0 | 318 |
+| last720d | 2024-12-27 | 23 | 58 | 10 | 0 | 0 | 564 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for macports-base lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:07Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:30:53Z._
