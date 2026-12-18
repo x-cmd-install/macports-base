@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 23 | 3 | 0 | 0 | 64 |
-| last60d | 2026-10-18 | 1 | 24 | 3 | 0 | 0 | 72 |
-| 90d | 2026-09-18 | 2 | 25 | 3 | 0 | 0 | 80 |
-| last180d | 2026-06-20 | 3 | 28 | 5 | 0 | 0 | 113 |
-| 360d | 2025-12-22 | 12 | 51 | 10 | 0 | 0 | 318 |
-| last720d | 2024-12-27 | 23 | 58 | 10 | 0 | 0 | 564 |
+| 30d | 2026-11-18 | 1 | 23 | 3 | 0 | 0 | 64 |
+| last60d | 2026-10-19 | 1 | 24 | 3 | 0 | 0 | 72 |
+| 90d | 2026-09-19 | 2 | 25 | 3 | 0 | 0 | 80 |
+| last180d | 2026-06-21 | 3 | 28 | 5 | 0 | 0 | 113 |
+| 360d | 2025-12-23 | 12 | 51 | 10 | 0 | 0 | 318 |
+| last720d | 2024-12-28 | 23 | 58 | 10 | 0 | 0 | 564 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for macports-base lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:30:53Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:25Z._
