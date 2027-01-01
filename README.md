@@ -14,12 +14,12 @@ x install macports-base
 
 ## Code insight
 
-Total: **1,199,652** lines of code across **2584** files in the top 5 languages.
+Total: **1,199,751** lines of code across **2585** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 509,127 | 213,907 | 65,708 | 605 |
-| Tcl | 408,981 | 105,239 | 61,066 | 1201 |
+| Tcl | 409,079 | 105,253 | 61,085 | 1202 |
 | Html | 150,485 | 2,822 | 1,503 | 530 |
 | CHeader | 56,557 | 34,783 | 6,448 | 228 |
 | M4 | 27,480 | 7,375 | 1,662 | 20 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.13.0-beta1` (2026-10-13)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-01
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 1,104 · **Forks**: 291 · **Open issues**: 0 · **Contributors**: 91
+- **Stars**: 1,104 · **Forks**: 292 · **Open issues**: 0 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 292 · **Open PRs**: 37 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9160
+- **Releases**: 71 · **Merged PRs**: 293 · **Open PRs**: 36 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 9161
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 2 | 4 | 0 | 0 | 31 |
-| last60d | 2026-11-01 | 1 | 24 | 4 | 0 | 0 | 81 |
-| 90d | 2026-10-02 | 2 | 25 | 4 | 0 | 0 | 86 |
-| last180d | 2026-07-04 | 3 | 28 | 6 | 0 | 0 | 115 |
-| 360d | 2026-01-05 | 12 | 52 | 11 | 0 | 0 | 318 |
-| last720d | 2025-01-10 | 23 | 59 | 11 | 0 | 0 | 573 |
+| 30d | 2026-12-02 | 1 | 3 | 3 | 0 | 0 | 32 |
+| last60d | 2026-11-02 | 1 | 25 | 3 | 0 | 0 | 82 |
+| 90d | 2026-10-03 | 2 | 26 | 3 | 0 | 0 | 87 |
+| last180d | 2026-07-05 | 3 | 29 | 5 | 0 | 0 | 116 |
+| 360d | 2026-01-06 | 12 | 53 | 10 | 0 | 0 | 319 |
+| last720d | 2025-01-11 | 23 | 60 | 10 | 0 | 0 | 572 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for macports-base lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:12:37Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:56Z._
